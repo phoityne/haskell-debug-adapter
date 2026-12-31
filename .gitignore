@@ -8,3 +8,4 @@ hie.yaml
 cabal.project.*
 .vscode
 build.sh
+build.bat

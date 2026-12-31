@@ -1,3 +1,7 @@
+20261231 haskell-debug-adapter-0.0.43.0
+  * [PR] fixing for hie_bios >= 0.20.0 (#40)
+
+
 20250316 haskell-debug-adapter-0.0.42.0
   * [PR] Use hie-bios to generalize build command #37
 
