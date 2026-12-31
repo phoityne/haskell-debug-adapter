@@ -167,7 +167,9 @@ startGHCi req = do
 
     -- getCompilerOptions depends on CWD being the proper root dir.
     let compilerOpts = D.withCurrentDirectory cwd $
-#if MIN_VERSION_hie_bios(0,14,0)
+#if MIN_VERSION_hie_bios(0,20,0)
+                          HIE.getCompilerOptions (HIE.singleTarget startup_file) HIE.LoadFile cradle
+#elif MIN_VERSION_hie_bios(0,14,0)
                           HIE.getCompilerOptions startup_file HIE.LoadFile cradle
 #else
                           HIE.getCompilerOptions startup_file [] cradle
